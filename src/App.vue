@@ -37,7 +37,7 @@ const titulo = computed(() => {
 </script>
 
 <template>
-  <div class="tela">
+  <div class="tela" :class="{ capa: !estado }">
     <div v-if="estado" class="topo">
       <span class="rot cresce">{{ titulo }}</span>
       <Placar v-if="estado.fase !== 'combate'" pequeno />

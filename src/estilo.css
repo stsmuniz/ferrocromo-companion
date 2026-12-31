@@ -6,7 +6,7 @@
 :root{--fundo:#17181A;--sup:#1E1F22;--sup2:#25262A;--borda:#6B5026;--tx:#FFC04D;--tx2:#C8902F;--tx3:#A07A36;--dest:#FFB000;--suave:#3B2A0C;--perigo:#FF5A36;--bom:#FFE58A}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body,#app{width:100%;height:100%}body{background:#0c0c0d;color:var(--tx);font:600 16px R;overflow:hidden}
-.tela{position:relative;width:100%;height:100dvh;margin:0 auto;background:var(--fundo);display:flex;flex-direction:column}
+.tela{position:relative;width:100%;height:100dvh;margin:0 auto;background:var(--fundo) url('./mapa-dentro.svg') center/cover;display:flex;flex-direction:column}
 .topo{display:flex;align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid var(--borda)}
 .corpo{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:10px}
 .rodape{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--borda)}
@@ -146,3 +146,5 @@ h1.marca{font-size:min(8.5vw,80px);letter-spacing:.08em;white-space:nowrap}
   .arena .ctr button{padding:2px 0}.marcador b{font-size:40px}.marcador .rot{font-size:11px}
   .rodape{padding:6px 12px}.rodape button{padding-top:9px;padding-bottom:9px}
 }
+/* mapa de territórios ao fundo: um pouco mais visível na tela inicial */
+.tela.capa{background-image:url('./mapa-capa.svg')}
