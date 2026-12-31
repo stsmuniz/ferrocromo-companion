@@ -151,7 +151,7 @@
     "valor": -1
    }
   ],
-  "regraTexto": "Campo de contenção: a Sabotagem de combatentes Conectados aplica −1 a mais por acerto.",
+  "regraTexto": "Campo de contenção: quando um combatente Conectado com Sabotagem causa dano, reduz 1 a mais da defesa atingida (máximo 3).",
   "regra": {
    "codigo": "SABOTAGEM_MAIS",
    "alvo": "Conectados",

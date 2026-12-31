@@ -11,6 +11,22 @@ export function ajustar(estado, jogadorId, campo, delta) {
   return e
 }
 
+/** Liga ou desliga Exposto (−1 DEF e −1 SDEF). Guarda o que tirou, para devolver o mesmo ao desligar. */
+export function alternarExposto(estado, jogadorId) {
+  const e = copiar(estado)
+  const l = e.combate.lutadores[jogadorId]
+  if (l.exposto) {
+    l.df += l.exposto.df
+    l.sdef += l.exposto.sdef
+    delete l.exposto
+  } else {
+    l.exposto = { df: Math.min(1, l.df), sdef: Math.min(1, l.sdef) }
+    l.df -= l.exposto.df
+    l.sdef -= l.exposto.sdef
+  }
+  return e
+}
+
 export const emMorteSubita = (estado, regras) => estado.combate.rodada >= regras.morteSubitaRodada
 
 /** Passa a vez ao próximo vivo, abrindo a rodada seguinte quando a ordem dá a volta. */

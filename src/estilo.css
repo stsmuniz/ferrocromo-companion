@@ -21,6 +21,8 @@ button:active{background:#FFB00033}button:disabled{opacity:.35}
 input{font:600 17px R;color:var(--tx);background:var(--sup);border:1px solid var(--borda);border-radius:3px;padding:10px;width:100%}
 .mod{background:var(--sup);border:1px solid var(--borda);border-radius:3px;padding:10px;display:flex;flex-direction:column;gap:6px}
 .sub{color:var(--tx2);font-size:14px}.item{cursor:pointer}.item.apagado{opacity:.4}.item.marcado{border-color:var(--dest);background:var(--suave)}
+.selo{padding:5px 7px;font-size:12px;border-style:dashed;border-color:var(--borda);color:var(--tx3)}
+.exposto .selo{border-style:solid;border-color:var(--perigo);color:var(--fundo);background:var(--perigo)}.painel.exposto{border-color:var(--perigo)}
 .vez{border-color:var(--dest);box-shadow:0 0 14px #FFB00059}.caido{opacity:.55}
 .vida{display:flex;align-items:center;justify-content:space-between}
 .vida strong{font:900 40px O;color:var(--tx);text-shadow:0 0 10px #FFB00088}.vida strong small{font:14px M;color:var(--tx3)}

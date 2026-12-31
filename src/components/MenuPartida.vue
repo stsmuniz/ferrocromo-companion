@@ -1,11 +1,18 @@
 <script setup>
-import { ref, computed } from 'vue'
+import { ref, computed, onMounted, onUnmounted } from 'vue'
 import Folha from './Folha.vue'
 import CabecalhoModulo from './CabecalhoModulo.vue'
 import CartaItem from './CartaItem.vue'
 import { usePartida, dados } from '../usePartida.js'
 
 const { estado, folha, preferencias, rolar, encerrar, terminar, desfazer, podeDesfazer } = usePartida()
+// iPhone não deixa página entrar em tela cheia: lá o botão não aparece.
+const temTelaCheia = !!document.documentElement.requestFullscreen
+const cheia = ref(!!document.fullscreenElement)
+const ler = () => { cheia.value = !!document.fullscreenElement }
+onMounted(() => document.addEventListener('fullscreenchange', ler))
+onUnmounted(() => document.removeEventListener('fullscreenchange', ler))
+const alternarTelaCheia = () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen())?.catch(() => {})
 const versao = typeof __VERSAO__ === 'string' ? __VERSAO__ : ''
 const busca = ref('')
 const filtrar = (lista) => lista.filter((c) => c.nome.toLowerCase().includes(busca.value.toLowerCase()))
@@ -20,6 +27,7 @@ const territorios = computed(() => filtrar(dados.territorios))
       <button @click="folha = null; rolar()">ROLAR DADO</button>
       <button @click="folha = 'cartas'">CARTAS</button>
       <button :disabled="!podeDesfazer" @click="folha = null; desfazer()">↶ DESFAZER</button>
+      <button v-if="temTelaCheia" @click="alternarTelaCheia">TELA CHEIA: {{ cheia ? 'LIGADA' : 'DESLIGADA' }}</button>
       <button @click="preferencias.crt = !preferencias.crt">EFEITO CRT: {{ preferencias.crt ? 'LIGADO' : 'DESLIGADO' }}</button>
       <button v-if="estado?.fase === 'combate'" @click="folha = 'encerrar'">ENCERRAR COMBATE</button>
       <button v-if="estado && estado.fase !== 'fimPartida'" @click="folha = 'terminar'">TERMINAR PARTIDA</button>

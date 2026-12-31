@@ -1,5 +1,5 @@
 import { test, expect } from 'vitest'
-import { ajustar, passarVez, emMorteSubita } from '../src/core/combate.js'
+import { alternarExposto, ajustar, passarVez, emMorteSubita } from '../src/core/combate.js'
 import { criarHistorico, aplicar, desfazer, podeDesfazer, LIMITE } from '../src/core/historico.js'
 import { regras, preparar, lutar } from './apoio.js'
 
@@ -56,4 +56,12 @@ test('@spec:AC-013 (núcleo) desfazer volta tudo ao que era antes do último toq
   expect(desfazer(h)).toBe(h)
   for (let i = 0; i < LIMITE + 5; i++) h = aplicar(h, (e) => ajustar(e, 0, 'atk', 1))
   expect(h.passados).toHaveLength(LIMITE)
+})
+
+test('Exposto tira 1 de DEF e SDEF e devolve o mesmo ao desligar', () => {
+  const antes = lutar(preparar())
+  const ligado = alternarExposto(antes, 0)
+  const l = ligado.combate.lutadores[0]
+  expect([l.df, l.sdef]).toEqual([antes.combate.lutadores[0].df - 1, antes.combate.lutadores[0].sdef - 1])
+  expect(alternarExposto(ligado, 0)).toEqual(antes)
 })
