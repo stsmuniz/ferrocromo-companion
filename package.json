@@ -1,0 +1,27 @@
+{
+  "name": "ferrocromo-companion",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@fontsource/orbitron": "^6.0.0",
+    "@fontsource/rajdhani": "^6.0.0",
+    "@fontsource/share-tech-mono": "^6.0.0",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "@vue/test-utils": "^2.6.0",
+    "happy-dom": "^21.0.4",
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "dados": "node tools/exportar-dados.mjs",
+    "test": "vitest run"
+  },
+  "version": "0.1.0"
+}

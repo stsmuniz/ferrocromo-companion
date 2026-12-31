@@ -1,0 +1,148 @@
+@font-face{font-family:O;font-weight:800;font-display:swap;src:url('@fontsource/orbitron/files/orbitron-latin-800-normal.woff2') format('woff2')}
+@font-face{font-family:O;font-weight:900;font-display:swap;src:url('@fontsource/orbitron/files/orbitron-latin-900-normal.woff2') format('woff2')}
+@font-face{font-family:R;font-weight:600;font-display:swap;src:url('@fontsource/rajdhani/files/rajdhani-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:R;font-weight:700;font-display:swap;src:url('@fontsource/rajdhani/files/rajdhani-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:M;font-weight:400;font-display:swap;src:url('@fontsource/share-tech-mono/files/share-tech-mono-latin-400-normal.woff2') format('woff2')}
+:root{--fundo:#17181A;--sup:#1E1F22;--sup2:#25262A;--borda:#6B5026;--tx:#FFC04D;--tx2:#C8902F;--tx3:#A07A36;--dest:#FFB000;--suave:#3B2A0C;--perigo:#FF5A36;--bom:#FFE58A}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body,#app{width:100%;height:100%}body{background:#0c0c0d;color:var(--tx);font:600 16px R;overflow:hidden}
+.tela{position:relative;width:100%;height:100dvh;margin:0 auto;background:var(--fundo);display:flex;flex-direction:column}
+.topo{display:flex;align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid var(--borda)}
+.corpo{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:10px}
+.rodape{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--borda)}
+.rot{font:11.5px M;letter-spacing:1.6px;text-transform:uppercase;color:var(--tx3)}
+.cab{display:flex;align-items:center;gap:8px}.cab i{width:7px;height:7px;background:var(--dest)}.cab s{flex:1;height:1px;background:var(--borda)}
+h1{font:900 34px O;letter-spacing:4px;text-align:center;text-shadow:0 0 14px #FFB00099;margin:26px 0}
+h3{font:800 14px O}
+button{font:14px M;letter-spacing:1.4px;color:var(--dest);background:transparent;border:1px solid var(--dest);border-radius:3px;padding:12px 14px;min-width:42px;cursor:pointer}
+button:active{background:#FFB00033}button:disabled{opacity:.35}
+.principal{background:var(--dest);color:var(--fundo);box-shadow:0 0 14px #FFB00066}
+.cresce{flex:1}.linha{display:flex;gap:8px;align-items:center}
+input{font:600 17px R;color:var(--tx);background:var(--sup);border:1px solid var(--borda);border-radius:3px;padding:10px;width:100%}
+.mod{background:var(--sup);border:1px solid var(--borda);border-radius:3px;padding:10px;display:flex;flex-direction:column;gap:6px}
+.sub{color:var(--tx2);font-size:14px}.item{cursor:pointer}.item.apagado{opacity:.4}.item.marcado{border-color:var(--dest);background:var(--suave)}
+.vez{border-color:var(--dest);box-shadow:0 0 14px #FFB00059}.caido{opacity:.55}
+.vida{display:flex;align-items:center;justify-content:space-between}
+.vida strong{font:900 40px O;color:var(--tx);text-shadow:0 0 10px #FFB00088}.vida strong small{font:14px M;color:var(--tx3)}
+.vida strong.baixa{color:var(--perigo)}.vida button{padding:9px 8px}
+.atrs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.ctr{display:flex;align-items:center;gap:4px}.ctr .rot{width:38px}.ctr b{flex:1;text-align:center;font:800 19px O}.ctr b.sobe{color:var(--bom)}.ctr b.desce{color:var(--perigo)}
+.ctr button{padding:6px 0;min-width:34px}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:8px}.duas>div{display:flex;flex-direction:column;gap:6px}
+.mini b{font:900 28px O;text-align:center}
+.meio{display:flex;justify-content:center}.meio button{padding:16px 28px}
+.big{font:900 40px O;text-align:center;text-shadow:0 0 12px #FFB00088}
+.placar{display:flex;justify-content:center;gap:44px;text-align:center}.placar b{display:block;font:900 56px O}
+.aviso{border-color:var(--perigo);color:var(--perigo);text-align:center}
+.veu{position:absolute;inset:0;background:#000b;display:flex;align-items:flex-end;z-index:5}
+.folha{width:100%;max-height:85%;overflow-y:auto;background:var(--sup2);border-top:1px solid var(--dest);padding:14px;display:flex;flex-direction:column;gap:10px}
+.crt{pointer-events:none;position:absolute;inset:0;z-index:9;background:repeating-linear-gradient(0deg,transparent 0 2px,#0005 2px 3px),radial-gradient(ellipse at center,#FFB0000d,transparent 55%,#0008 105%)}
+
+.tela{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.vida{gap:4px}.vida button{flex:1;max-width:64px}
+.arena{gap:8px}.lado{display:flex;flex-direction:column;gap:8px;min-width:0}
+.centro{display:flex;align-items:center;justify-content:center;gap:10px}
+.dado{width:68px;height:68px;border-radius:50%;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 16px #FFB00066;background:var(--suave);flex:none}
+.dado span{font-size:30px;line-height:1}
+.deitado{display:none}
+.veu.centrado{align-items:center;justify-content:center}
+.caixa-dado{background:var(--sup2);border:1px solid var(--dest);border-radius:3px;box-shadow:0 0 30px #FFB00066;padding:18px;width:min(78%,300px);display:flex;flex-direction:column;gap:10px;text-align:center}
+.face{font:900 clamp(80px,26vmin,130px) O;text-shadow:0 0 18px #FFB000;animation:giro .35s ease-out}
+@keyframes giro{from{transform:rotate(-200deg) scale(.4);opacity:0}}
+.form{display:flex;flex-direction:column;gap:10px}
+/* tablet e computador em pé */
+@media (min-width:700px) and (orientation:portrait){body{font-size:19px}}
+/* deitado: o layout se rearranja */
+@media (orientation:landscape){
+  .topo{padding:4px 12px}.topo button{padding:5px 10px}
+  .corpo{padding:8px;gap:8px}
+  .rodape{padding:6px 12px}.rodape button{padding:8px 14px}
+  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));align-content:start}
+  .grade>.cab,.grade>input,.grade>.linha{grid-column:1/-1}
+  .inicio{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px}
+  .em-pe{display:none}
+  .arena{display:grid;grid-template-columns:minmax(0,1fr) clamp(108px,16vw,180px) minmax(0,1fr);align-content:safe center;align-items:stretch}
+  .lado{justify-content:center}.lado>.mod,.lado>.assento,.assento>.mod{flex:1;justify-content:center}
+  .inteiro{grid-column:1/-1}
+  .centro{flex-direction:column}
+  .centro button:not(.dado){width:100%;padding:10px 4px}
+  .deitado{display:block}
+  .mini{padding:6px;gap:2px}.mini b{font-size:20px}
+}
+@media (orientation:landscape) and (max-height:460px){
+  h1{font-size:28px;margin:0}
+  .mod{padding:7px;gap:4px}.vida strong{font-size:32px}
+  .vida button,.ctr button{padding:5px 0;min-width:30px}
+  .ctr .rot{width:34px}.dado{width:60px;height:60px}
+}
+/* telas baixas em pé */
+@media (orientation:portrait) and (max-height:720px){
+  .arena{gap:6px}.arena .mod{padding:6px;gap:3px}.vida strong{font-size:30px}
+  .arena .vida button,.arena .ctr button{padding:4px 0}.dado{width:54px;height:54px}.dado span{font-size:22px}
+}
+/* o dado fica no meio da tela */
+@media (orientation:portrait){.arena{justify-content:safe center}}
+
+/* placar grande: no meio em pé, no alto do centro deitado */
+.marcador{display:flex;align-items:flex-end;justify-content:center;gap:18px;text-align:center}
+.marcador b{display:block;font:900 64px/1 O;text-shadow:0 0 16px #FFB000aa}
+.marcador i{font:28px M;font-style:normal;color:var(--tx3);padding-bottom:12px}
+.marcador .rot{display:block;max-width:110px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px}
+.d6{font-size:18px;min-width:84px}
+.dado.deitado{display:none}
+@media (orientation:portrait){.centro{flex-direction:column;gap:8px}}
+@media (orientation:landscape){
+  .dado.deitado{display:flex}
+  .marcador{gap:8px}.marcador b{font-size:clamp(40px,6vw,96px)}.marcador i{font-size:18px;padding-bottom:8px}.marcador .rot{max-width:7vw;min-width:44px;letter-spacing:0}
+}
+@media (orientation:portrait) and (max-height:720px){.marcador b{font-size:44px}.marcador i{padding-bottom:6px}}
+/* telas grandes: ocupa tudo e aumenta as peças */
+@media (min-width:1280px) and (min-height:700px){
+  body{font-size:22px}.rot{font-size:15px}h3{font-size:22px}.sub{font-size:19px}button{font-size:19px}
+  .arena{grid-template-columns:minmax(0,1fr) clamp(220px,18vw,360px) minmax(0,1fr)!important;gap:20px;padding:20px}
+  .arena .mod{padding:22px;gap:18px}.vida strong{font-size:96px}.vida strong small{font-size:24px}
+  .vida button{max-width:120px;padding:20px 0}.ctr button{padding:14px 0;min-width:60px}.ctr b{font-size:36px}.ctr .rot{width:56px}
+  .atrs{gap:14px}.dado{width:120px;height:120px}.dado span{font-size:56px}
+  .mini b{font-size:44px}.inicio{padding:0 8%}h1{font-size:72px}
+}
+@media (min-width:1280px) and (min-height:700px) and (orientation:landscape){
+  .arena{align-content:stretch!important;align-items:stretch!important;grid-template-rows:minmax(0,1fr)}
+  .arena:has(>.inteiro){grid-template-rows:auto minmax(0,1fr)}
+  .marcador .rot{font-size:20px;max-width:9vw}
+}
+@media (max-width:380px){.rodape button,.barra button{white-space:nowrap;padding:12px 6px;letter-spacing:0;font-size:13px}.d6{min-width:64px}}
+.gira{display:none;font-size:12px;padding:3px 8px}.barra{display:none}.assento{display:flex;flex-direction:column;gap:6px}
+@media (orientation:portrait){.gira{display:block}.girado{transform:rotate(180deg)}
+  .barra{display:flex;gap:8px}.barra button{white-space:nowrap}.oculto{display:none!important}
+  .virado{transform:rotate(180deg)}
+  .virado .face{animation:none}
+}
+
+/* ---------- app: itens que viraram botões e a barra de ações ---------- */
+.item{width:100%;text-align:left;color:var(--tx);font:600 16px R;letter-spacing:0;padding:10px}
+button.item.mod{border-color:var(--borda)}button.item.marcado{border-color:var(--dest)}button.item.vez{border-color:var(--dest)}
+.mini{text-align:center}.mini b{border:0;background:none;color:var(--tx);padding:0;box-shadow:none}
+.regra{color:var(--tx2)}.painel{min-width:0}
+.quebra{flex-wrap:wrap}.rodape.coluna{flex-direction:column}
+.controles{display:none}
+output.face{display:block}
+@media (orientation:landscape){
+  .controles{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%}
+  .controles .passar{order:2;flex:none}.controles .desfazer{order:3}
+  .controles .d6{order:1;width:68px;height:68px;min-width:0;border-radius:50%;padding:0;background:var(--suave);box-shadow:0 0 16px #FFB00066}
+}
+
+/* o título é uma palavra só: o tamanho acompanha a largura */
+h1.marca{font-size:min(8.5vw,80px);letter-spacing:.08em;white-space:nowrap}
+@media (orientation:landscape){h1.marca{font-size:min(4.2vw,72px)}}
+
+/* o dado é redondo na coluna do meio */
+@media (orientation:landscape){.centro .controles .d6{width:68px;height:68px;padding:0}}
+@media (orientation:landscape) and (min-width:1280px) and (min-height:700px){.centro .controles .d6{width:120px;height:120px;font-size:24px}}
+/* telas baixas em pé: os dois painéis cabem sem rolar */
+@media (orientation:portrait) and (max-height:720px){
+  .topo{padding:3px 12px}.topo button{padding:5px 10px}
+  .arena{padding:6px 8px}.arena .regra{font-size:13px;line-height:1.15}
+  .arena .ctr button{padding:2px 0}.marcador b{font-size:40px}.marcador .rot{font-size:11px}
+  .rodape{padding:6px 12px}.rodape button{padding-top:9px;padding-bottom:9px}
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+
+# ficam só na máquina de quem desenvolve
+.spec/
+.claude/
+prototipos/
+onpspec.config.json

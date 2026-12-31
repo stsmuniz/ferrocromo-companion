@@ -1,0 +1,1026 @@
+[
+ {
+  "id": "H01",
+  "nome": "Bastião-7",
+  "faccao": "Mechano",
+  "divisao": "Guarda do Núcleo-Frio",
+  "tipo": "Blindado",
+  "conectado": true,
+  "atk": 4,
+  "df": 4,
+  "satk": 2,
+  "sdef": 4,
+  "vida": 25,
+  "raridade": "Rara",
+  "piloto": "VIGÍLIA v3.2",
+  "regraTipo": "O primeiro ataque sofrido em cada combate causa 2 a menos de dano (nunca menos que 1).",
+  "ataques": [
+   {
+    "nome": "Prensa Hidráulica",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Se causar dano, o alvo perde 1 ATK até o fim do combate."
+   },
+   {
+    "nome": "Descarga de Contenção",
+    "categoria": "Especial",
+    "custo": 2,
+    "poder": 2,
+    "texto": "O alvo fica Exposto (−1 DEF e −1 SDEF até o fim do combate)."
+   }
+  ]
+ },
+ {
+  "id": "H02",
+  "nome": "Muralha Remendada",
+  "faccao": "Humano",
+  "divisao": "Engenheiros de Terra-sem-nome",
+  "tipo": "Blindado",
+  "conectado": false,
+  "atk": 6,
+  "df": 3,
+  "satk": 2,
+  "sdef": 2,
+  "vida": 22,
+  "raridade": "Incomum",
+  "piloto": "Capitã Varela",
+  "regraTipo": "O primeiro ataque sofrido em cada combate causa 1 a menos de dano (nunca menos que 1).",
+  "ataques": [
+   {
+    "nome": "Pancada de Escora",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Calço de Entulho",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 2,
+    "texto": "O combatente restaura 2 de vida."
+   }
+  ]
+ },
+ {
+  "id": "H03",
+  "nome": "Cabo-Solto",
+  "faccao": "Humano",
+  "divisao": "Clã da Faísca-Viva",
+  "tipo": "Sobrecarga",
+  "conectado": false,
+  "atk": 2,
+  "df": 1,
+  "satk": 6,
+  "sdef": 1,
+  "vida": 31,
+  "raridade": "Comum",
+  "piloto": "Cabo Tavares",
+  "regraTipo": "1 vez por combate, soma +2+1d6 a um ataque. Depois fica Exposto.",
+  "ataques": [
+   {
+    "nome": "Soco de Cano",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Arco Voltaico",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 0,
+    "texto": "Sem efeito."
+   }
+  ]
+ },
+ {
+  "id": "H04",
+  "nome": "Canhão-9",
+  "faccao": "Mechano",
+  "divisao": "Enxame Supercondutor",
+  "tipo": "Sobrecarga",
+  "conectado": true,
+  "atk": 2,
+  "df": 4,
+  "satk": 6,
+  "sdef": 4,
+  "vida": 24,
+  "raridade": "Comum",
+  "piloto": "ENX-0099",
+  "regraTipo": "1 vez por combate, soma +4 a um ataque. Depois fica Exposto.",
+  "ataques": [
+   {
+    "nome": "Coronhada Térmica",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Disparo Calibrado",
+    "categoria": "Especial",
+    "custo": 2,
+    "poder": 2,
+    "texto": "Sem efeito."
+   }
+  ]
+ },
+ {
+  "id": "H05",
+  "nome": "Grito-de-Ferro",
+  "faccao": "Humano",
+  "divisao": "Clã da Faísca-Viva",
+  "tipo": "Fúria",
+  "conectado": false,
+  "atk": 4,
+  "df": 2,
+  "satk": 2,
+  "sdef": 3,
+  "vida": 25,
+  "raridade": "Incomum",
+  "piloto": "Comandante Vidal",
+  "regraTipo": "+1 ATK e +1 SATK a cada 3 de vida perdida no combate, até +2.",
+  "ataques": [
+   {
+    "nome": "Marretada",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Berro de Guerra",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 3,
+    "texto": "O combatente ganha +1 ATK até o fim do combate (acumula até +4)."
+   }
+  ]
+ },
+ {
+  "id": "H06",
+  "nome": "Triturador-4",
+  "faccao": "Mechano",
+  "divisao": "Enxame Supercondutor",
+  "tipo": "Fúria",
+  "conectado": true,
+  "atk": 4,
+  "df": 3,
+  "satk": 2,
+  "sdef": 4,
+  "vida": 22,
+  "raridade": "Incomum",
+  "piloto": "ENX-4471",
+  "regraTipo": "+1 ATK e +1 SATK a cada 4 de vida perdida no combate, até +2.",
+  "ataques": [
+   {
+    "nome": "Lâmina Rotativa",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Surto de Energia",
+    "categoria": "Especial",
+    "custo": 2,
+    "poder": 2,
+    "texto": "O combatente ganha +2 ATK até o fim do combate (acumula até +4)."
+   }
+  ]
+ },
+ {
+  "id": "H07",
+  "nome": "Interferidor",
+  "faccao": "Mechano",
+  "divisao": "Guarda do Núcleo-Frio",
+  "tipo": "Sabotagem",
+  "conectado": true,
+  "atk": 4,
+  "df": 3,
+  "satk": 3,
+  "sdef": 1,
+  "vida": 28,
+  "raridade": "Rara",
+  "piloto": "NF/0x4E1",
+  "regraTipo": "Ao causar dano, o alvo perde 2 na defesa usada (o dobro se Conectado), até −3.",
+  "ataques": [
+   {
+    "nome": "Chicote de Cabos",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Pulso Parasita",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 1,
+    "texto": "Se causar dano, o alvo perde 1 DEF até o fim do combate (2 se for Conectado) E sofre 1 de dano direto adicional. Soma-se ao Sabotagem."
+   }
+  ]
+ },
+ {
+  "id": "H08",
+  "nome": "Armadilheira",
+  "faccao": "Humano",
+  "divisao": "Engenheiros de Terra-sem-nome",
+  "tipo": "Sabotagem",
+  "conectado": false,
+  "atk": 5,
+  "df": 1,
+  "satk": 3,
+  "sdef": 1,
+  "vida": 24,
+  "raridade": "Rara",
+  "piloto": "Tenente Duarte",
+  "regraTipo": "Ao causar dano, o alvo perde 1 na defesa usada, até −3.",
+  "ataques": [
+   {
+    "nome": "Laço de Arame",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Se causar dano, o alvo perde 1 SDEF até o fim do combate E sofre 1 de dano direto adicional."
+   },
+   {
+    "nome": "Mina de Garrafa",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 2,
+    "texto": "O alvo perde 1 DEF até o fim do combate (funciona contra qualquer combatente)."
+   }
+  ]
+ },
+ {
+  "id": "H09",
+  "nome": "Lâmina-Zero",
+  "faccao": "Mechano",
+  "divisao": "Protocolo Silencioso",
+  "tipo": "Emboscada",
+  "conectado": true,
+  "atk": 5,
+  "df": 4,
+  "satk": 2,
+  "sdef": 4,
+  "vida": 22,
+  "raridade": "Incomum",
+  "piloto": "ORMESIAS",
+  "regraTipo": "O primeiro ataque no combate ignora 2 de DEF (ou SDEF).",
+  "ataques": [
+   {
+    "nome": "Corte Preciso",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Estocada Térmica",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 3,
+    "texto": "Se o alvo estiver Exposto, +2 de dano."
+   }
+  ]
+ },
+ {
+  "id": "H10",
+  "nome": "Sombra da Estrada",
+  "faccao": "Humano",
+  "divisao": "Andarilhos do Fio-Fino",
+  "tipo": "Emboscada",
+  "conectado": false,
+  "atk": 5,
+  "df": 2,
+  "satk": 3,
+  "sdef": 1,
+  "vida": 26,
+  "raridade": "Comum",
+  "piloto": "O Major",
+  "regraTipo": "O primeiro ataque no combate ignora 2 de DEF (ou SDEF).",
+  "ataques": [
+   {
+    "nome": "Facada",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Golpe Sujo",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 2,
+    "texto": "Soma 1d6 ao dano."
+   }
+  ]
+ },
+ {
+  "id": "H11",
+  "nome": "Remendeira",
+  "faccao": "Humano",
+  "divisao": "Andarilhos do Fio-Fino",
+  "tipo": "Reparo",
+  "conectado": false,
+  "atk": 5,
+  "df": 2,
+  "satk": 2,
+  "sdef": 2,
+  "vida": 28,
+  "raridade": "Incomum",
+  "piloto": "Dra. Arantes",
+  "regraTipo": "Restaura 3 de vida por 2 de energia, 2 vez(es) por combate. Não gasta a ação.",
+  "ataques": [
+   {
+    "nome": "Chave de Grifo",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Se causar dano, o combatente restaura 1 de vida (Sangria)."
+   },
+   {
+    "nome": "Faísca de Solda",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 2,
+    "texto": "O combatente restaura 2 de vida."
+   }
+  ]
+ },
+ {
+  "id": "H12",
+  "nome": "Unidade Médica-5",
+  "faccao": "Mechano",
+  "divisao": "Protocolo Silencioso",
+  "tipo": "Reparo",
+  "conectado": true,
+  "atk": 5,
+  "df": 3,
+  "satk": 3,
+  "sdef": 4,
+  "vida": 26,
+  "raridade": "Incomum",
+  "piloto": "WENDIGO",
+  "regraTipo": "Restaura 3 de vida por 2 de energia, 1 vez(es) por combate. Não gasta a ação.",
+  "ataques": [
+   {
+    "nome": "Braço Auxiliar",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Se causar dano, o combatente restaura 1 de vida (Sangria)."
+   },
+   {
+    "nome": "Ciclo de Recuperação",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 3,
+    "texto": "Coloque 1 equipamento do Refugo no fundo do arsenal."
+   }
+  ]
+ },
+ {
+  "id": "H13",
+  "nome": "Oráculo-3",
+  "faccao": "Mechano",
+  "divisao": "Coletivo Axioma",
+  "tipo": "Planejamento",
+  "conectado": true,
+  "atk": 4,
+  "df": 3,
+  "satk": 4,
+  "sdef": 2,
+  "vida": 26,
+  "raridade": "Incomum",
+  "piloto": "AXM-3 build 12",
+  "regraTipo": "No início do combate, ganha 4 de energia.",
+  "ataques": [
+   {
+    "nome": "Golpe de Cálculo",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Projeção",
+    "categoria": "Especial",
+    "custo": 2,
+    "poder": 1,
+    "texto": "O combatente ganha +1 ATK e +1 SATK até o fim do combate (acumula até +4)."
+   }
+  ]
+ },
+ {
+  "id": "H14",
+  "nome": "Capitão de Retalhos",
+  "faccao": "Humano",
+  "divisao": "Conselho de Cinza-Viva",
+  "tipo": "Planejamento",
+  "conectado": false,
+  "atk": 4,
+  "df": 2,
+  "satk": 4,
+  "sdef": 4,
+  "vida": 21,
+  "raridade": "Incomum",
+  "piloto": "Coronel Aurélio Sá",
+  "regraTipo": "No início do combate, ganha 3 de energia.",
+  "ataques": [
+   {
+    "nome": "Cajado Improvisado",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Plano B",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 0,
+    "texto": "O combatente ganha +1 ATK e +1 SATK até o fim do combate (acumula até +4)."
+   }
+  ]
+ },
+ {
+  "id": "H15",
+  "nome": "Sucateiro",
+  "faccao": "Humano",
+  "divisao": "Conselho de Cinza-Viva",
+  "tipo": "Adaptação",
+  "conectado": false,
+  "atk": 4,
+  "df": 2,
+  "satk": 3,
+  "sdef": 3,
+  "vida": 22,
+  "raridade": "Comum",
+  "piloto": "Intendente Ferraz",
+  "regraTipo": "Depois da revelação, +2 em ATK, DEF, SATK ou SDEF até o fim do combate.",
+  "ataques": [
+   {
+    "nome": "Chave Inglesa",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Improviso",
+    "categoria": "Especial",
+    "custo": 2,
+    "poder": 3,
+    "texto": "Soma 1d6 ao dano."
+   }
+  ]
+ },
+ {
+  "id": "H16",
+  "nome": "Unidade Polivalente-1",
+  "faccao": "Mechano",
+  "divisao": "Coletivo Axioma",
+  "tipo": "Adaptação",
+  "conectado": true,
+  "atk": 4,
+  "df": 4,
+  "satk": 3,
+  "sdef": 5,
+  "vida": 17,
+  "raridade": "Incomum",
+  "piloto": "AXM-1 build 40",
+  "regraTipo": "Depois da revelação, +2 em ATK, DEF, SATK ou SDEF até o fim do combate.",
+  "ataques": [
+   {
+    "nome": "Soco Modular",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Rajada Adaptável",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 1,
+    "texto": "O combatente ganha +1 em um atributo à escolha até o fim do combate (até +4)."
+   }
+  ]
+ },
+ {
+  "id": "H17",
+  "nome": "Chapeiro",
+  "faccao": "Humano",
+  "divisao": "Engenheiros de Terra-sem-nome",
+  "tipo": "Blindado",
+  "conectado": false,
+  "atk": 5,
+  "df": 3,
+  "satk": 2,
+  "sdef": 3,
+  "vida": 25,
+  "raridade": "Comum",
+  "piloto": "Sargento Prado",
+  "regraTipo": "O primeiro ataque sofrido em cada combate causa 1 a menos de dano (nunca menos que 1).",
+  "ataques": [
+   {
+    "nome": "Martelo de Rebite",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Rebite Quente",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 2,
+    "texto": "O alvo perde 1 DEF até o fim do combate."
+   }
+  ]
+ },
+ {
+  "id": "H18",
+  "nome": "Faiscadeira",
+  "faccao": "Humano",
+  "divisao": "Clã da Faísca-Viva",
+  "tipo": "Sobrecarga",
+  "conectado": false,
+  "atk": 3,
+  "df": 1,
+  "satk": 4,
+  "sdef": 2,
+  "vida": 25,
+  "raridade": "Rara",
+  "piloto": "Iara Montenegro",
+  "regraTipo": "1 vez por combate, soma +2+1d6 a um ataque. Depois fica Exposto.",
+  "ataques": [
+   {
+    "nome": "Toque Elétrico",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Se causar dano, o alvo perde 1 SDEF até o fim do combate."
+   },
+   {
+    "nome": "Arco de Retorno",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 0,
+    "texto": "Se causar dano, o alvo perde 1 SDEF até o fim do combate e sofre 1 de dano direto adicional."
+   }
+  ]
+ },
+ {
+  "id": "H19",
+  "nome": "Brigador",
+  "faccao": "Humano",
+  "divisao": "Clã da Faísca-Viva",
+  "tipo": "Fúria",
+  "conectado": false,
+  "atk": 4,
+  "df": 2,
+  "satk": 2,
+  "sdef": 2,
+  "vida": 27,
+  "raridade": "Comum",
+  "piloto": "Capataz Bastos",
+  "regraTipo": "+1 ATK e +1 SATK a cada 3 de vida perdida no combate, até +2.",
+  "ataques": [
+   {
+    "nome": "Cotovelada",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Fúria Cega",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 0,
+    "texto": "Soma 1d6 ao dano."
+   }
+  ]
+ },
+ {
+  "id": "H20",
+  "nome": "Cortadora de Cabos",
+  "faccao": "Humano",
+  "divisao": "Engenheiros de Terra-sem-nome",
+  "tipo": "Sabotagem",
+  "conectado": false,
+  "atk": 4,
+  "df": 2,
+  "satk": 3,
+  "sdef": 4,
+  "vida": 19,
+  "raridade": "Incomum",
+  "piloto": "Irene Valadão",
+  "regraTipo": "Ao causar dano, o alvo perde 1 na defesa usada, até −3.",
+  "ataques": [
+   {
+    "nome": "Alicate",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Se causar dano, o alvo perde 1 ATK até o fim do combate."
+   },
+   {
+    "nome": "Curto Provocado",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 2,
+    "texto": "O alvo fica Exposto (−1 DEF e −1 SDEF até o fim do combate)."
+   }
+  ]
+ },
+ {
+  "id": "H21",
+  "nome": "Vigia do Poente",
+  "faccao": "Humano",
+  "divisao": "Andarilhos do Fio-Fino",
+  "tipo": "Emboscada",
+  "conectado": false,
+  "atk": 5,
+  "df": 0,
+  "satk": 3,
+  "sdef": 4,
+  "vida": 24,
+  "raridade": "Rara",
+  "piloto": "Alferes Moura",
+  "regraTipo": "O primeiro ataque no combate ignora 2 de DEF (ou SDEF).",
+  "ataques": [
+   {
+    "nome": "Corte no Tendão",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Se causar dano, o alvo perde 1 ATK até o fim do combate."
+   },
+   {
+    "nome": "Tiro de Tocaia",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 2,
+    "texto": "+2 de dano."
+   }
+  ]
+ },
+ {
+  "id": "H22",
+  "nome": "Curandeiro de Estrada",
+  "faccao": "Humano",
+  "divisao": "Andarilhos do Fio-Fino",
+  "tipo": "Reparo",
+  "conectado": false,
+  "atk": 5,
+  "df": 3,
+  "satk": 2,
+  "sdef": 1,
+  "vida": 31,
+  "raridade": "Comum",
+  "piloto": "Mestre Lacerda",
+  "regraTipo": "Restaura 3 de vida por 2 de energia, 2 vez(es) por combate. Não gasta a ação.",
+  "ataques": [
+   {
+    "nome": "Bengalada",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Unguento de Graxa",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 1,
+    "texto": "O combatente restaura 2 de vida."
+   }
+  ]
+ },
+ {
+  "id": "H23",
+  "nome": "Leitora de Cinzas",
+  "faccao": "Humano",
+  "divisao": "Conselho de Cinza-Viva",
+  "tipo": "Planejamento",
+  "conectado": false,
+  "atk": 4,
+  "df": 3,
+  "satk": 4,
+  "sdef": 2,
+  "vida": 22,
+  "raridade": "Incomum",
+  "piloto": "Conselheira Andrade",
+  "regraTipo": "No início do combate, ganha 3 de energia.",
+  "ataques": [
+   {
+    "nome": "Bastão de Brasa",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Presságio",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 2,
+    "texto": "O alvo perde 1 ATK até o fim do combate."
+   }
+  ]
+ },
+ {
+  "id": "H24",
+  "nome": "Faz-Tudo",
+  "faccao": "Humano",
+  "divisao": "Conselho de Cinza-Viva",
+  "tipo": "Adaptação",
+  "conectado": false,
+  "atk": 4,
+  "df": 2,
+  "satk": 4,
+  "sdef": 5,
+  "vida": 20,
+  "raridade": "Incomum",
+  "piloto": "Aspirante Teixeira",
+  "regraTipo": "Depois da revelação, +2 em ATK, DEF, SATK ou SDEF até o fim do combate.",
+  "ataques": [
+   {
+    "nome": "Ferramenta Errada",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Gambiarra",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 1,
+    "texto": "O combatente ganha +1 em um atributo à escolha até o fim do combate (até +4)."
+   }
+  ]
+ },
+ {
+  "id": "H25",
+  "nome": "Sentinela-2",
+  "faccao": "Mechano",
+  "divisao": "Guarda do Núcleo-Frio",
+  "tipo": "Blindado",
+  "conectado": true,
+  "atk": 5,
+  "df": 3,
+  "satk": 2,
+  "sdef": 2,
+  "vida": 24,
+  "raridade": "Comum",
+  "piloto": "POSTO-2 · v1.9",
+  "regraTipo": "O primeiro ataque sofrido em cada combate causa 2 a menos de dano (nunca menos que 1).",
+  "ataques": [
+   {
+    "nome": "Golpe de Escudo",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Tiro de Bloqueio",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 4,
+    "texto": "O alvo perde 1 ATK até o fim do combate."
+   }
+  ]
+ },
+ {
+  "id": "H26",
+  "nome": "Arco-12",
+  "faccao": "Mechano",
+  "divisao": "Enxame Supercondutor",
+  "tipo": "Sobrecarga",
+  "conectado": true,
+  "atk": 3,
+  "df": 1,
+  "satk": 6,
+  "sdef": 1,
+  "vida": 33,
+  "raridade": "Incomum",
+  "piloto": "ENX-1200",
+  "regraTipo": "1 vez por combate, soma +4 a um ataque. Depois fica Exposto.",
+  "ataques": [
+   {
+    "nome": "Pulso Curto",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Feixe Saturado",
+    "categoria": "Especial",
+    "custo": 2,
+    "poder": 1,
+    "texto": "O alvo perde 1 SDEF até o fim do combate."
+   }
+  ]
+ },
+ {
+  "id": "H27",
+  "nome": "Moedor-6",
+  "faccao": "Mechano",
+  "divisao": "Enxame Supercondutor",
+  "tipo": "Fúria",
+  "conectado": true,
+  "atk": 6,
+  "df": 2,
+  "satk": 2,
+  "sdef": 2,
+  "vida": 21,
+  "raridade": "Comum",
+  "piloto": "ENX-6006",
+  "regraTipo": "+1 ATK e +1 SATK a cada 4 de vida perdida no combate, até +2.",
+  "ataques": [
+   {
+    "nome": "Rolo Compressor",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Moagem Total",
+    "categoria": "Especial",
+    "custo": 2,
+    "poder": 3,
+    "texto": "O alvo perde 1 DEF até o fim do combate."
+   }
+  ]
+ },
+ {
+  "id": "H28",
+  "nome": "Ruído-4",
+  "faccao": "Mechano",
+  "divisao": "Guarda do Núcleo-Frio",
+  "tipo": "Sabotagem",
+  "conectado": true,
+  "atk": 4,
+  "df": 3,
+  "satk": 3,
+  "sdef": 3,
+  "vida": 23,
+  "raridade": "Comum",
+  "piloto": "SILÊNCIO.4",
+  "regraTipo": "Ao causar dano, o alvo perde 2 na defesa usada (o dobro se Conectado), até −3.",
+  "ataques": [
+   {
+    "nome": "Estática",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Ruído Branco",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 3,
+    "texto": "Sem efeito."
+   }
+  ]
+ },
+ {
+  "id": "H29",
+  "nome": "Espectro-8",
+  "faccao": "Mechano",
+  "divisao": "Protocolo Silencioso",
+  "tipo": "Emboscada",
+  "conectado": true,
+  "atk": 4,
+  "df": 4,
+  "satk": 3,
+  "sdef": 2,
+  "vida": 28,
+  "raridade": "Comum",
+  "piloto": "LABATUT",
+  "regraTipo": "O primeiro ataque no combate ignora 2 de DEF (ou SDEF).",
+  "ataques": [
+   {
+    "nome": "Corte Fantasma",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Disparo Silencioso",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 4,
+    "texto": "Sem efeito."
+   }
+  ]
+ },
+ {
+  "id": "H30",
+  "nome": "Restaurador-0",
+  "faccao": "Mechano",
+  "divisao": "Protocolo Silencioso",
+  "tipo": "Reparo",
+  "conectado": true,
+  "atk": 5,
+  "df": 3,
+  "satk": 3,
+  "sdef": 3,
+  "vida": 27,
+  "raridade": "Rara",
+  "piloto": "MARBAS",
+  "regraTipo": "Restaura 3 de vida por 2 de energia, 1 vez(es) por combate. Não gasta a ação.",
+  "ataques": [
+   {
+    "nome": "Pinça de Sutura",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Se causar dano, o combatente restaura 1 de vida (Sangria)."
+   },
+   {
+    "nome": "Bisturi de Plasma",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 2,
+    "texto": "O alvo fica Exposto (−1 DEF e −1 SDEF até o fim do combate)."
+   }
+  ]
+ },
+ {
+  "id": "H31",
+  "nome": "Vetor-5",
+  "faccao": "Mechano",
+  "divisao": "Coletivo Axioma",
+  "tipo": "Planejamento",
+  "conectado": true,
+  "atk": 5,
+  "df": 3,
+  "satk": 3,
+  "sdef": 2,
+  "vida": 24,
+  "raridade": "Comum",
+  "piloto": "AXM-5 build 7",
+  "regraTipo": "No início do combate, ganha 4 de energia.",
+  "ataques": [
+   {
+    "nome": "Golpe Vetorial",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Trajetória Ótima",
+    "categoria": "Especial",
+    "custo": 2,
+    "poder": 4,
+    "texto": "Sem efeito."
+   }
+  ]
+ },
+ {
+  "id": "H32",
+  "nome": "Mímico-2",
+  "faccao": "Mechano",
+  "divisao": "Coletivo Axioma",
+  "tipo": "Adaptação",
+  "conectado": true,
+  "atk": 4,
+  "df": 3,
+  "satk": 5,
+  "sdef": 4,
+  "vida": 16,
+  "raridade": "Incomum",
+  "piloto": "AXM-2 build 2b",
+  "regraTipo": "Depois da revelação, +2 em ATK, DEF, SATK ou SDEF até o fim do combate.",
+  "ataques": [
+   {
+    "nome": "Soco Espelhado",
+    "categoria": "Físico",
+    "custo": 0,
+    "poder": 1,
+    "texto": "Sem efeito."
+   },
+   {
+    "nome": "Cópia de Padrão",
+    "categoria": "Especial",
+    "custo": 1,
+    "poder": 1,
+    "texto": "O combatente ganha +1 ATK e +1 SATK até o fim do combate (acumula até +4)."
+   }
+  ]
+ }
+]

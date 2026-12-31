@@ -1,0 +1,526 @@
+[
+ {
+  "id": "B01",
+  "nome": "Terra-sem-nome",
+  "faccao": "Humano",
+  "raridade": "Rara",
+  "modificadores": [
+   {
+    "tipo": "Blindado",
+    "atributo": "sdef",
+    "valor": 1
+   },
+   {
+    "tipo": "Sabotagem",
+    "atributo": "satk",
+    "valor": 1
+   },
+   {
+    "tipo": "Emboscada",
+    "atributo": "vida",
+    "valor": -1
+   }
+  ],
+  "regraTexto": "Interferência: combatentes Conectados perdem 1 SDEF.",
+  "regra": {
+   "codigo": "ATRIBUTO",
+   "alvo": "Conectados",
+   "atributo": "sdef",
+   "valor": -1
+  }
+ },
+ {
+  "id": "B02",
+  "nome": "Ferro-Velho",
+  "faccao": "Humano",
+  "raridade": "Incomum",
+  "modificadores": [
+   {
+    "tipo": "Fúria",
+    "atributo": "vida",
+    "valor": 1
+   },
+   {
+    "tipo": "Adaptação",
+    "atributo": "vida",
+    "valor": 1
+   },
+   {
+    "tipo": "Planejamento",
+    "atributo": "satk",
+    "valor": -1
+   }
+  ],
+  "regraTexto": "",
+  "regra": null
+ },
+ {
+  "id": "B03",
+  "nome": "Cratera de Cinzas",
+  "faccao": "Humano",
+  "raridade": "Incomum",
+  "modificadores": [
+   {
+    "tipo": "Emboscada",
+    "atributo": "vida",
+    "valor": 1
+   },
+   {
+    "tipo": "Sobrecarga",
+    "atributo": "satk",
+    "valor": 1
+   },
+   {
+    "tipo": "Blindado",
+    "atributo": "sdef",
+    "valor": -2
+   }
+  ],
+  "regraTexto": "",
+  "regra": null
+ },
+ {
+  "id": "B04",
+  "nome": "Fábrica Automatizada",
+  "faccao": "Mechano",
+  "raridade": "Incomum",
+  "modificadores": [
+   {
+    "tipo": "Blindado",
+    "atributo": "sdef",
+    "valor": 2
+   },
+   {
+    "tipo": "Reparo",
+    "atributo": "sdef",
+    "valor": 2
+   },
+   {
+    "tipo": "Fúria",
+    "atributo": "vida",
+    "valor": -1
+   }
+  ],
+  "regraTexto": "",
+  "regra": null
+ },
+ {
+  "id": "B05",
+  "nome": "Laboratório Selado",
+  "faccao": "Mechano",
+  "raridade": "Incomum",
+  "modificadores": [
+   {
+    "tipo": "Planejamento",
+    "atributo": "satk",
+    "valor": 1
+   },
+   {
+    "tipo": "Sobrecarga",
+    "atributo": "satk",
+    "valor": 1
+   },
+   {
+    "tipo": "Adaptação",
+    "atributo": "satk",
+    "valor": -2
+   }
+  ],
+  "regraTexto": "",
+  "regra": null
+ },
+ {
+  "id": "B06",
+  "nome": "Campo Magnético",
+  "faccao": "Mechano",
+  "raridade": "Rara",
+  "modificadores": [
+   {
+    "tipo": "Sabotagem",
+    "atributo": "satk",
+    "valor": 1
+   },
+   {
+    "tipo": "Blindado",
+    "atributo": "sdef",
+    "valor": 1
+   },
+   {
+    "tipo": "Reparo",
+    "atributo": "sdef",
+    "valor": -1
+   }
+  ],
+  "regraTexto": "Campo de contenção: a Sabotagem de combatentes Conectados aplica −1 a mais por acerto.",
+  "regra": {
+   "codigo": "SABOTAGEM_MAIS",
+   "alvo": "Conectados",
+   "atributo": null,
+   "valor": 1
+  }
+ },
+ {
+  "id": "B07",
+  "nome": "Arena de Duelo",
+  "faccao": "Neutro",
+  "raridade": "Comum",
+  "modificadores": [],
+  "regraTexto": "Sem modificadores.",
+  "regra": null
+ },
+ {
+  "id": "B08",
+  "nome": "Ruínas da Cidade Velha",
+  "faccao": "Neutro",
+  "raridade": "Comum",
+  "modificadores": [
+   {
+    "tipo": "Adaptação",
+    "atributo": "vida",
+    "valor": 1
+   },
+   {
+    "tipo": "Reparo",
+    "atributo": "sdef",
+    "valor": 2
+   },
+   {
+    "tipo": "Sobrecarga",
+    "atributo": "vida",
+    "valor": -1
+   }
+  ],
+  "regraTexto": "",
+  "regra": null
+ },
+ {
+  "id": "B09",
+  "nome": "Túneis do Metrô",
+  "faccao": "Neutro",
+  "raridade": "Comum",
+  "modificadores": [
+   {
+    "tipo": "Emboscada",
+    "atributo": "vida",
+    "valor": 1
+   },
+   {
+    "tipo": "Fúria",
+    "atributo": "vida",
+    "valor": 1
+   },
+   {
+    "tipo": "Sabotagem",
+    "atributo": "satk",
+    "valor": -2
+   }
+  ],
+  "regraTexto": "",
+  "regra": null
+ },
+ {
+  "id": "B10",
+  "nome": "Fornalha a Céu Aberto",
+  "faccao": "Humano",
+  "raridade": "Rara",
+  "modificadores": [
+   {
+    "tipo": "Sobrecarga",
+    "atributo": "satk",
+    "valor": 1
+   },
+   {
+    "tipo": "Fúria",
+    "atributo": "vida",
+    "valor": 1
+   },
+   {
+    "tipo": "Emboscada",
+    "atributo": "vida",
+    "valor": -1
+   }
+  ],
+  "regraTexto": "Faíscas soltas: a Sobrecarga de combatentes não Conectados soma +1.",
+  "regra": {
+   "codigo": "SOBRECARGA_MAIS",
+   "alvo": "Não Conectados",
+   "atributo": null,
+   "valor": 1
+  }
+ },
+ {
+  "id": "B11",
+  "nome": "Estrada de Poeira",
+  "faccao": "Humano",
+  "raridade": "Incomum",
+  "modificadores": [
+   {
+    "tipo": "Emboscada",
+    "atributo": "vida",
+    "valor": 1
+   },
+   {
+    "tipo": "Reparo",
+    "atributo": "vida",
+    "valor": 1
+   },
+   {
+    "tipo": "Planejamento",
+    "atributo": "satk",
+    "valor": -1
+   }
+  ],
+  "regraTexto": "",
+  "regra": null
+ },
+ {
+  "id": "B12",
+  "nome": "Fogueira do Conselho",
+  "faccao": "Humano",
+  "raridade": "Rara",
+  "modificadores": [
+   {
+    "tipo": "Planejamento",
+    "atributo": "satk",
+    "valor": 1
+   },
+   {
+    "tipo": "Adaptação",
+    "atributo": "vida",
+    "valor": 1
+   },
+   {
+    "tipo": "Sabotagem",
+    "atributo": "satk",
+    "valor": -2
+   }
+  ],
+  "regraTexto": "Conselho: o Planejamento dá +1 de energia.",
+  "regra": {
+   "codigo": "PLANEJAMENTO_MAIS",
+   "alvo": "Todos",
+   "atributo": null,
+   "valor": 1
+  }
+ },
+ {
+  "id": "B13",
+  "nome": "Câmara de Indução",
+  "faccao": "Mechano",
+  "raridade": "Rara",
+  "modificadores": [
+   {
+    "tipo": "Sobrecarga",
+    "atributo": "satk",
+    "valor": 1
+   },
+   {
+    "tipo": "Fúria",
+    "atributo": "vida",
+    "valor": 1
+   },
+   {
+    "tipo": "Adaptação",
+    "atributo": "vida",
+    "valor": -1
+   }
+  ],
+  "regraTexto": "Refrigeração líquida: a Fúria de combatentes Conectados ganha +1 a cada 3 de vida perdida (em vez de 4).",
+  "regra": {
+   "codigo": "FURIA_PASSO",
+   "alvo": "Conectados",
+   "atributo": null,
+   "valor": 3
+  }
+ },
+ {
+  "id": "B14",
+  "nome": "Galeria de Manutenção",
+  "faccao": "Mechano",
+  "raridade": "Rara",
+  "modificadores": [
+   {
+    "tipo": "Emboscada",
+    "atributo": "vida",
+    "valor": 1
+   },
+   {
+    "tipo": "Reparo",
+    "atributo": "sdef",
+    "valor": 2
+   },
+   {
+    "tipo": "Fúria",
+    "atributo": "vida",
+    "valor": -1
+   }
+  ],
+  "regraTexto": "Sinal fantasma: a Emboscada de combatentes Conectados ignora 1 de defesa a mais.",
+  "regra": {
+   "codigo": "EMBOSCADA_MAIS",
+   "alvo": "Conectados",
+   "atributo": null,
+   "valor": 1
+  }
+ },
+ {
+  "id": "B15",
+  "nome": "Sala de Simulação",
+  "faccao": "Mechano",
+  "raridade": "Rara",
+  "modificadores": [
+   {
+    "tipo": "Planejamento",
+    "atributo": "satk",
+    "valor": 1
+   },
+   {
+    "tipo": "Adaptação",
+    "atributo": "vida",
+    "valor": 1
+   },
+   {
+    "tipo": "Sobrecarga",
+    "atributo": "vida",
+    "valor": -1
+   }
+  ],
+  "regraTexto": "",
+  "regra": null
+ },
+ {
+  "id": "B16",
+  "nome": "Oficina de Beira de Estrada",
+  "faccao": "Humano",
+  "raridade": "Rara",
+  "modificadores": [
+   {
+    "tipo": "Reparo",
+    "atributo": "sdef",
+    "valor": 2
+   },
+   {
+    "tipo": "Adaptação",
+    "atributo": "vida",
+    "valor": 1
+   },
+   {
+    "tipo": "Fúria",
+    "atributo": "vida",
+    "valor": -1
+   }
+  ],
+  "regraTexto": "Bancada: o Reparo de combatentes não Conectados restaura +1.",
+  "regra": {
+   "codigo": "REPARO_MAIS",
+   "alvo": "Não Conectados",
+   "atributo": null,
+   "valor": 1
+  }
+ },
+ {
+  "id": "B17",
+  "nome": "Estaleiro de Montagem",
+  "faccao": "Mechano",
+  "raridade": "Incomum",
+  "modificadores": [
+   {
+    "tipo": "Adaptação",
+    "atributo": "vida",
+    "valor": 1
+   },
+   {
+    "tipo": "Sabotagem",
+    "atributo": "satk",
+    "valor": 2
+   },
+   {
+    "tipo": "Sobrecarga",
+    "atributo": "vida",
+    "valor": -1
+   }
+  ],
+  "regraTexto": "Linha viva: a Adaptação de combatentes Conectados dá +1.",
+  "regra": {
+   "codigo": "ADAPTACAO_MAIS",
+   "alvo": "Conectados",
+   "atributo": null,
+   "valor": 1
+  }
+ },
+ {
+  "id": "B18",
+  "nome": "Cemitério de Colossos",
+  "faccao": "Humano",
+  "raridade": "Incomum",
+  "modificadores": [
+   {
+    "tipo": "Sabotagem",
+    "atributo": "satk",
+    "valor": 2
+   },
+   {
+    "tipo": "Blindado",
+    "atributo": "sdef",
+    "valor": 2
+   },
+   {
+    "tipo": "Sobrecarga",
+    "atributo": "vida",
+    "valor": -1
+   }
+  ],
+  "regraTexto": "",
+  "regra": null
+ },
+ {
+  "id": "B19",
+  "nome": "Torre de Resfriamento",
+  "faccao": "Mechano",
+  "raridade": "Comum",
+  "modificadores": [
+   {
+    "tipo": "Sobrecarga",
+    "atributo": "satk",
+    "valor": 1
+   },
+   {
+    "tipo": "Reparo",
+    "atributo": "sdef",
+    "valor": 2
+   },
+   {
+    "tipo": "Emboscada",
+    "atributo": "vida",
+    "valor": -1
+   }
+  ],
+  "regraTexto": "",
+  "regra": null
+ },
+ {
+  "id": "B20",
+  "nome": "Rio Seco",
+  "faccao": "Neutro",
+  "raridade": "Comum",
+  "modificadores": [
+   {
+    "tipo": "Planejamento",
+    "atributo": "satk",
+    "valor": 1
+   },
+   {
+    "tipo": "Fúria",
+    "atributo": "vida",
+    "valor": 1
+   },
+   {
+    "tipo": "Blindado",
+    "atributo": "sdef",
+    "valor": -2
+   }
+  ],
+  "regraTexto": "",
+  "regra": null
+ }
+]
